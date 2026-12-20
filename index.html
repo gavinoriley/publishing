@@ -597,7 +597,7 @@ border-color 1.35s cubic-bezier(0.5, 0, 0.2, 1),
 color 1.35s cubic-bezier(0.5, 0, 0.2, 1);
 }
 
-/* soft glow halo that fades in behind the pill on hover */
+
 .gta-pill-btn::after {
 content: '';
 position: absolute;
@@ -729,7 +729,7 @@ transform: scale(1.02);
 
 .extended-content-section .image-container {
 zoom: 0.9;
-max-width: 1620px; /* two 800px photos + the 20px gap */
+max-width: 1620px; 
 }
 .extended-content-section .image-container img {
 max-width: 800px;
@@ -1355,7 +1355,7 @@ requestAnimationFrame(raf);
 requestAnimationFrame(raf);
 
 const scrollStage = document.getElementById('scrollStage');
-const heroViewport = document.getElementById('heroViewport'); // now the wrapper
+const heroViewport = document.getElementById('heroViewport'); 
 const revealHeroIntro = document.getElementById('revealHeroIntro');
 
 function handleScrollTransition() {
@@ -1447,7 +1447,7 @@ if (demonsSideText) demonsSideText.classList.remove('illuminated');
 }
 });
 
-// Trailer modal
+
 const watchTrailerBtn = document.getElementById('watchTrailerBtn');
 const trailerModal = document.getElementById('trailerModal');
 const trailerIframe = document.getElementById('trailerIframe');
@@ -1482,7 +1482,7 @@ if (e.target === trailerModal) closeTrailerModal();
 }
 if (watchTrailerBtn) watchTrailerBtn.addEventListener('click', openTrailerModal);
 
-// Image modal
+
 const clickableImages = document.querySelectorAll('.image-container img, .intro-preview-frame, .ending-gif-container img');
 const modal = document.querySelector('.image-modal');
 const modalImg = modal.querySelector('img');
@@ -1627,7 +1627,7 @@ if (!animFrameId) renderMenuBackground();
 
 startParticles();
 
-// Menu controls
+
 const menuToggle = document.getElementById('menuToggleBtn');
 const navOverlay = document.getElementById('mainNavOverlay');
 const menuLinksWrapper = document.getElementById('menuLinksWrapper');
@@ -1761,7 +1761,7 @@ if (e.target === navOverlay) toggleMenu();
 
 </script>
 <script>
-// NAV BAR STATE SYNC (matches homepage): fades the frosted bar out while the menu overlay is open
+
 (function () {
 var btn = document.getElementById('menuToggleBtn');
 var overlay = document.getElementById('mainNavOverlay');
